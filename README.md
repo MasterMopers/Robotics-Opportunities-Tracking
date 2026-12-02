@@ -26,7 +26,9 @@ This repo is public, so its GitHub Actions minutes are unlimited (a private repo
 
 <!-- BEGIN AUTOGEN -->
 
-### 📡 15 actionable opportunities right now · 38 accepted total · updated 2026-11-01 13:30 EST
+### 📡 15 actionable opportunities right now · 39 accepted total · updated 2026-12-02 06:57 EST
+
+_1 item(s) excluded below as confidently non-US (location text names a specific non-US place). Items whose location is still Unknown are kept visible, not excluded -- this filter only removes what we can actually tell is outside the US, never a guess._
 
 ## Act now
 _The 15 highest-fit opportunities that aren't confirmed ineligible, ranked by relevance, eligibility, prize/grant size, and deadline urgency (see lib/rank.py). This is the section worth reading end to end -- everything else below is either time-sensitive, unresolved, or explicitly out of reach._
@@ -34,57 +36,57 @@ _The 15 highest-fit opportunities that aren't confirmed ineligible, ranked by re
 | Opportunity | Type | Prize/Amount | Format (location) | Deadline | Eligibility | Fit |
 | --- | --- | --- | --- | --- | --- | --- |
 | [Many Small Steps for Robots, One Giant Leap for Mankind](https://www.notboring.co/p/robot-steps) | Contest | $25 | Unknown | rolling/unknown | Unknown | 0.56 |
-| [Knight Neuronix Ryxen](https://www.pcbway.com/project/sponsor/Knight_Neuronix_Ryxen_d002a8c3.html) | Contest | $3,500 | Unknown | rolling/unknown | Unknown | 0.49 |
-| [Since AI 2026](https://sinceai2026.devpost.com/) | Contest | €50,000 | In-person (Kupittaa Campus, Turku) | 2026-11-08 | Unknown | 0.37 |
-| [Thiel Fellowship](https://sologrants.com/guide/thiel-fellowship) | Grant | $100k | Remote (Worldwide) | rolling/unknown | Unknown | 0.35 |
-| [Ottawa](https://www.awesomefoundation.org/en/chapters/ottawa) | Grant | $1,000 | Unknown | rolling/unknown | Unknown | 0.35 |
-| [AlphaPilot – Lockheed Martin AI Drone Racing Innovation Challenge](https://www.herox.com/alphapilot) | Contest | $1,000,000 | Remote | rolling/unknown | Unknown | 0.35 |
-| [4588G Vex v5 HS team](https://www.pcbway.com/project/sponsor/4588G_Vex_v5_HS_team_c322c25f.html) | Contest | $2,500 | Unknown | rolling/unknown | Unknown | 0.34 |
-| [Protostars](https://sologrants.com/guide/blackbird) | Grant | $50k | Unknown | rolling/unknown | Unknown | 0.34 |
-| [Raiden S0-1](https://www.pcbway.com/project/sponsor/Raiden_S0_1_6851c36f.html) | Contest | $110 | Unknown | rolling/unknown | Unknown | 0.31 |
-| [Kingston](https://www.awesomefoundation.org/en/chapters/kingston-on) | Grant | $1,000 | In-person (the co-working space at 945 Princess St) | rolling/unknown | Unknown | 0.30 |
-| [Boston, MA](https://www.awesomefoundation.org/en/chapters/boston) | Grant | $1,000 | Unknown | rolling/unknown | Unknown | 0.30 |
-| [Scope-AI-Thon 2026 - AI for Detection of Acute Patient Deterioration](https://scope-ai-thon-2026.devpost.com/) | Contest | $CAD 1,400 | Remote | 2026-11-14 | Unknown | 0.30 |
-| [Narisetti Grants](https://sologrants.com/guide/narisettigrants) | Grant | $100-$1,000 | Remote | rolling/unknown | Unknown | 0.29 |
-| [Forgehacks](https://forgehacks-biztech.devpost.com/) | Contest | $6,000 | In-person (Pharmacutical Sciences Building) | 2027-02-28 | Unknown | 0.28 |
-| [San Francisco, CA](https://www.awesomefoundation.org/en/chapters/sf) | Grant | $100 | Unknown | rolling/unknown | Unknown | 0.28 |
+| [Knight Neuronix Ryxen](https://www.pcbway.com/project/sponsor/Knight_Neuronix_Ryxen_d002a8c3.html) | Contest | $3,500 | Unknown | rolling/unknown | Unknown | 0.48 |
+| [Trelis AI Grants](https://trelis.com/trelis-ai-grants/) | Grant | $500 | Unknown | rolling/unknown | Unknown | 0.36 |
+| [QNX Global Hackathon](https://qnx.devpost.com/) | Contest | $50,000 | Remote | 2026-12-15 | Unknown | 0.35 |
+| [Thiel Fellowship](https://sologrants.com/guide/thiel-fellowship) | Grant | $100k | Remote (Worldwide) | rolling/unknown | Unknown | 0.34 |
+| [Ottawa](https://www.awesomefoundation.org/en/chapters/ottawa) | Grant | $1,000 | Unknown | rolling/unknown | Unknown | 0.33 |
+| [AlphaPilot – Lockheed Martin AI Drone Racing Innovation Challenge](https://www.herox.com/alphapilot) | Contest | $1,000,000 | Remote | rolling/unknown | Unknown | 0.33 |
+| [4588G Vex v5 HS team](https://www.pcbway.com/project/sponsor/4588G_Vex_v5_HS_team_c322c25f.html) | Contest | $2,500 | Unknown | rolling/unknown | Unknown | 0.33 |
+| [Protostars](https://sologrants.com/guide/blackbird) | Grant | $50k | Unknown | rolling/unknown | Unknown | 0.33 |
+| [Raiden S0-1](https://www.pcbway.com/project/sponsor/Raiden_S0_1_6851c36f.html) | Contest | $110 | Unknown | rolling/unknown | Unknown | 0.30 |
+| [Kingston](https://www.awesomefoundation.org/en/chapters/kingston-on) | Grant | $1,000 | In-person (the co-working space at 945 Princess St) | rolling/unknown | Unknown | 0.29 |
+| [Boston, MA](https://www.awesomefoundation.org/en/chapters/boston) | Grant | $1,000 | Unknown | rolling/unknown | Unknown | 0.29 |
+| [Forgehacks](https://forgehacks-biztech.devpost.com/) | Contest | $6,000 | In-person (Pharmacutical Sciences Building) | 2027-02-28 | Unknown | 0.27 |
+| [Narisetti Grants](https://sologrants.com/guide/narisettigrants) | Grant | $100-$1,000 | Remote | rolling/unknown | Unknown | 0.27 |
+| [GenHacks](https://genhacks-open.devpost.com/) | Contest | $CAD 1,050 | Remote | 2026-12-26 | Unknown | 0.26 |
 
 ## Closing soon
 _Contests inside 14 days of their deadline (regardless of Act-now rank)._
 
 | Contest | Deadline | Days left |
 | --- | --- | --- |
-| [Since AI 2026](https://sinceai2026.devpost.com/) | 2026-11-08 | 7 |
-| [Scope-AI-Thon 2026 - AI for Detection of Acute Patient Deterioration](https://scope-ai-thon-2026.devpost.com/) | 2026-11-14 | 13 |
+| [hack::peel 2026](https://hack-peel.devpost.com/) | 2026-12-13 | 11 |
+| [QNX Global Hackathon](https://qnx.devpost.com/) | 2026-12-15 | 13 |
 
 ## Watch calendar
 _Annual/monthly programs tracked by date instead of scraping a page that's static for 11 months._
 
 | Program | Next occurrence | Days away | Alert window |
 | --- | --- | --- | --- |
-| [NHRL Open Registration](https://www.nhrl.io/) | 2026-11-01 | 0 | alert 21d out |
-| [ICRA Competition Track Announcements](https://www.ieee-ras.org/conferences-workshops) | 2026-11-01 *(date unconfirmed, inferred from prior years)* | 0 | alert 30d out |
-| [Z Fellows](https://www.zfellows.com/) | 2026-11-01 | 0 | alert 14d out |
-| [Atomic Fellowship (gradCapital)](https://www.gradcapital.in/atomicfellow/) | 2026-11-01 *(date unconfirmed, inferred from prior years)* | 0 | alert 14d out |
-| [Adafruit (seasonal contests)](https://blog.adafruit.com/tag/contest/) | 2026-11-01 *(date unconfirmed, inferred from prior years)* | 0 | alert 14d out |
-| [SparkFun (design challenges)](https://www.sparkfun.com/news) | 2026-11-01 *(date unconfirmed, inferred from prior years)* | 0 | alert 14d out |
-| [Elephant Robotics (contests/exhibitions)](https://www.elephantrobotics.com/) | 2026-11-01 *(date unconfirmed, inferred from prior years)* | 0 | alert 14d out |
-| [CMU Undergraduate Research Office: SURG](https://www.cmu.edu/uro/academic-research/SURG/index.html) | 2026-11-01 | 0 | alert 14d out |
-| [IEEE-RAS Humanoids 2026](https://2026.ieee-humanoids.org/) | 2026-12-06 | 35 | alert 30d out |
-| [RSS 2026 (Robotics: Science and Systems)](https://roboticsconference.org/information/cfp/) | 2027-01-23 | 83 | alert 30d out |
-| [Interact Fellowship](https://joininteract.com/) | 2027-02-09 | 100 | alert 30d out |
-| [CMU Undergraduate Research Office: SURF](https://www.cmu.edu/uro/summer%20research%20fellowships/SURF/) | 2027-02-18 | 109 | alert 30d out |
-| [IROS 2027 (IEEE/RSJ Intelligent Robots and Systems)](https://www.ieee-ras.org/event/call-for-papers-paper-submission-deadline-iros-2027-ieee-rsj-international-conference-on-intelligent-robots-and-systems-iros-27403-0/) | 2027-03-01 | 120 | alert 30d out |
-| [Emergent Ventures](https://www.mercatus.org/emergent-ventures) | 2027-03-15 | 134 | alert 30d out |
-| [Astera Residency](https://astera.org/first-residency-cohort/) | 2027-04-19 | 169 | alert 30d out |
-| [CoRL 2026 (Conference on Robot Learning)](https://www.corl.org/contributions/call-for-papers) | 2027-05-26 | 206 | alert 30d out |
-| [RoboCup 2027](https://2027.robocup.org/) | 2027-06-17 | 228 | alert 30d out |
-| [Collegiate Inventors Competition](https://www.invent.org/collegiate-inventors) | 2027-06-25 *(date unconfirmed, inferred from prior years)* | 236 | alert 60d out |
-| [Neo Scholars](https://neo.com/scholars) | 2027-06-30 *(date unconfirmed, inferred from prior years)* | 241 | alert 30d out |
-| [Seeed Studio (design contests)](https://www.seeedstudio.com/) | 2027-06-30 *(date unconfirmed, inferred from prior years)* | 241 | alert 30d out |
-| [Bambu Lab / MakerWorld (design challenges)](https://blog.bambulab.com/) | 2027-07-10 *(date unconfirmed, inferred from prior years)* | 251 | alert 30d out |
-| [Lemelson-MIT Student Prize](https://lemelson.mit.edu/) | 2027-09-25 *(date unconfirmed, inferred from prior years)* | 328 | alert 45d out |
-| [CMU Swartz Center: Project Olympus Spark Grants](https://www.cmu.edu/swartz-center-for-entrepreneurship/resources-funding-and-talent/project-olympus-spark-grants/index.html) | 2027-10-01 *(date unconfirmed, inferred from prior years)* | 334 | alert 30d out |
+| [IEEE-RAS Humanoids 2026](https://2026.ieee-humanoids.org/) | 2026-12-06 | 4 | alert 30d out |
+| [NHRL Open Registration](https://www.nhrl.io/) | 2027-01-01 | 30 | alert 21d out |
+| [Z Fellows](https://www.zfellows.com/) | 2027-01-01 | 30 | alert 14d out |
+| [Atomic Fellowship (gradCapital)](https://www.gradcapital.in/atomicfellow/) | 2027-01-01 *(date unconfirmed, inferred from prior years)* | 30 | alert 14d out |
+| [Adafruit (seasonal contests)](https://blog.adafruit.com/tag/contest/) | 2027-01-01 *(date unconfirmed, inferred from prior years)* | 30 | alert 14d out |
+| [SparkFun (design challenges)](https://www.sparkfun.com/news) | 2027-01-01 *(date unconfirmed, inferred from prior years)* | 30 | alert 14d out |
+| [Elephant Robotics (contests/exhibitions)](https://www.elephantrobotics.com/) | 2027-01-01 *(date unconfirmed, inferred from prior years)* | 30 | alert 14d out |
+| [CMU Undergraduate Research Office: SURG](https://www.cmu.edu/uro/academic-research/SURG/index.html) | 2027-01-01 | 30 | alert 14d out |
+| [RSS 2026 (Robotics: Science and Systems)](https://roboticsconference.org/information/cfp/) | 2027-01-23 | 52 | alert 30d out |
+| [Interact Fellowship](https://joininteract.com/) | 2027-02-09 | 69 | alert 30d out |
+| [CMU Undergraduate Research Office: SURF](https://www.cmu.edu/uro/summer%20research%20fellowships/SURF/) | 2027-02-18 | 78 | alert 30d out |
+| [IROS 2027 (IEEE/RSJ Intelligent Robots and Systems)](https://www.ieee-ras.org/event/call-for-papers-paper-submission-deadline-iros-2027-ieee-rsj-international-conference-on-intelligent-robots-and-systems-iros-27403-0/) | 2027-03-01 | 89 | alert 30d out |
+| [Emergent Ventures](https://www.mercatus.org/emergent-ventures) | 2027-03-15 | 103 | alert 30d out |
+| [Astera Residency](https://astera.org/first-residency-cohort/) | 2027-04-19 | 138 | alert 30d out |
+| [CoRL 2026 (Conference on Robot Learning)](https://www.corl.org/contributions/call-for-papers) | 2027-05-26 | 175 | alert 30d out |
+| [RoboCup 2027](https://2027.robocup.org/) | 2027-06-17 | 197 | alert 30d out |
+| [Collegiate Inventors Competition](https://www.invent.org/collegiate-inventors) | 2027-06-25 *(date unconfirmed, inferred from prior years)* | 205 | alert 60d out |
+| [Neo Scholars](https://neo.com/scholars) | 2027-06-30 *(date unconfirmed, inferred from prior years)* | 210 | alert 30d out |
+| [Seeed Studio (design contests)](https://www.seeedstudio.com/) | 2027-06-30 *(date unconfirmed, inferred from prior years)* | 210 | alert 30d out |
+| [Bambu Lab / MakerWorld (design challenges)](https://blog.bambulab.com/) | 2027-07-10 *(date unconfirmed, inferred from prior years)* | 220 | alert 30d out |
+| [Lemelson-MIT Student Prize](https://lemelson.mit.edu/) | 2027-09-25 *(date unconfirmed, inferred from prior years)* | 297 | alert 45d out |
+| [CMU Swartz Center: Project Olympus Spark Grants](https://www.cmu.edu/swartz-center-for-entrepreneurship/resources-funding-and-talent/project-olympus-spark-grants/index.html) | 2027-10-01 *(date unconfirmed, inferred from prior years)* | 303 | alert 30d out |
+| [ICRA Competition Track Announcements](https://www.ieee-ras.org/conferences-workshops) | 2027-11-01 *(date unconfirmed, inferred from prior years)* | 334 | alert 30d out |
 
 ## Needs review
 
@@ -93,57 +95,134 @@ _Relevant and not confirmed ineligible, but at least one eligibility fact is sti
 
 | Item | Class | Fit |
 | --- | --- | --- |
-| [Custom Gearbox \| SAE Baja \| CCNY Racing](https://www.pcbway.com/project/sponsor/Custom_Gearbox_SAE_Baja_CCNY_Racing_36a9712c.html) | contest | 0.27 |
-| [Xor Grant](https://www.mechaelephant.com/microgrant) | grant | 0.26 |
-| [Nexara – Edge-AI Animatronic Physical Avatar Head](https://www.pcbway.com/project/sponsor/Nexara_Edge_AI_Animatronic_Physical_Avatar_Head_5c94782b.html) | contest | 0.26 |
-| [Modular Hardware Development & MCU Prototyping Platform](https://www.pcbway.com/project/sponsor/Modular_Hardware_Development_MCU_Prototyping_Platform_d21436c0.html) | contest | 0.26 |
 | [HackStorm 3.0: Sense, Think and Act](https://hackstorm3.devpost.com/) | contest | 0.26 |
-| [Magnificent Grants](https://sologrants.com/guide/magnificent) | grant | 0.25 |
-| [The cheetah bot - fastest line follower](https://www.pcbway.com/project/sponsor/The_cheetah_bot_fastest_line_follower_6aee7654.html) | contest | 0.24 |
-| [PIP Phase 1](https://www.pcbway.com/project/sponsor/PIP_Phase_1_f3167c2a.html) | contest | 0.24 |
-| [Newmarket](https://www.awesomefoundation.org/en/chapters/newmarket-ontario) | grant | 0.23 |
-| [24.15 Ghz RF Transceiver Prototype](https://www.pcbway.com/project/sponsor/24_15_Ghz_RF_Transceiver_Prototype_9a81275b.html) | contest | 0.21 |
-| [Safety seat](https://www.pcbway.com/project/sponsor/Safety_seat_230399c0.html) | contest | 0.21 |
-| [CACIQUE – Student-Developed Solid Rocket Motor](https://www.pcbway.com/project/sponsor/CACIQUE_Solid_Combustion_Motor_c581dbc3.html) | contest | 0.21 |
-| [ARMduino UNO (PY32F030) – Ultra Low-Cost 32-Bit ARM Development Board](https://www.pcbway.com/project/sponsor/ARMduino_UNO_PY32F030_Ultra_Low_Cost_32_Bit_ARM_Development_Board_f340c903.html) | contest | 0.21 |
-| [Rocket Avionics STM32H743ZIT6](https://www.pcbway.com/project/sponsor/Rocket_Avionics_STM32H743ZIT6_d8cb6f80.html) | contest | 0.21 |
-| [NERVA Ring](https://www.pcbway.com/project/sponsor/NERVA_Ring_b0359f0c.html) | contest | 0.21 |
-| [BB1 Prototype 3 (BB1-3)](https://www.pcbway.com/project/sponsor/BB1_Prototype_3_BB1_3_e796da89.html) | contest | 0.21 |
-| [Global AI Builder’s Challenge](https://global-ai-builders-challenge.devpost.com/) | contest | 0.21 |
-| [Syntax Summit](https://syntax-summit.devpost.com/) | contest | 0.16 |
+| [San Francisco, CA](https://www.awesomefoundation.org/en/chapters/sf) | grant | 0.26 |
+| [Custom Gearbox \| SAE Baja \| CCNY Racing](https://www.pcbway.com/project/sponsor/Custom_Gearbox_SAE_Baja_CCNY_Racing_36a9712c.html) | contest | 0.26 |
+| [Nexara – Edge-AI Animatronic Physical Avatar Head](https://www.pcbway.com/project/sponsor/Nexara_Edge_AI_Animatronic_Physical_Avatar_Head_5c94782b.html) | contest | 0.25 |
+| [Modular Hardware Development & MCU Prototyping Platform](https://www.pcbway.com/project/sponsor/Modular_Hardware_Development_MCU_Prototyping_Platform_d21436c0.html) | contest | 0.25 |
+| [MakeCU](https://v0-curc-makecu.vercel.app/) | contest | 0.25 |
+| [Xor Grant](https://www.mechaelephant.com/microgrant) | grant | 0.25 |
+| [Magnificent Grants](https://sologrants.com/guide/magnificent) | grant | 0.24 |
+| [The cheetah bot - fastest line follower](https://www.pcbway.com/project/sponsor/The_cheetah_bot_fastest_line_follower_6aee7654.html) | contest | 0.23 |
+| [PIP Phase 1](https://www.pcbway.com/project/sponsor/PIP_Phase_1_f3167c2a.html) | contest | 0.23 |
+| [Newmarket](https://www.awesomefoundation.org/en/chapters/newmarket-ontario) | grant | 0.21 |
+| [24.15 Ghz RF Transceiver Prototype](https://www.pcbway.com/project/sponsor/24_15_Ghz_RF_Transceiver_Prototype_9a81275b.html) | contest | 0.20 |
+| [Safety seat](https://www.pcbway.com/project/sponsor/Safety_seat_230399c0.html) | contest | 0.20 |
+| [CACIQUE – Student-Developed Solid Rocket Motor](https://www.pcbway.com/project/sponsor/CACIQUE_Solid_Combustion_Motor_c581dbc3.html) | contest | 0.20 |
+| [ARMduino UNO (PY32F030) – Ultra Low-Cost 32-Bit ARM Development Board](https://www.pcbway.com/project/sponsor/ARMduino_UNO_PY32F030_Ultra_Low_Cost_32_Bit_ARM_Development_Board_f340c903.html) | contest | 0.20 |
+| [Rocket Avionics STM32H743ZIT6](https://www.pcbway.com/project/sponsor/Rocket_Avionics_STM32H743ZIT6_d8cb6f80.html) | contest | 0.20 |
+| [NERVA Ring](https://www.pcbway.com/project/sponsor/NERVA_Ring_b0359f0c.html) | contest | 0.20 |
+| [BB1 Prototype 3 (BB1-3)](https://www.pcbway.com/project/sponsor/BB1_Prototype_3_BB1_3_e796da89.html) | contest | 0.20 |
+| [Build305](https://build305.devpost.com/) | contest | 0.12 |
 
 ### Classification unclear
 _The classifier couldn't confidently call these contest vs. grant vs. neither -- worth a quick human look rather than being silently dropped._
 
 | Item | Source | Contest score | Grant score |
 | --- | --- | --- | --- |
+| [Show HN: Nylon Robotics SDK (Baremetal on Pi, Linux-Free)](https://nylon.grandtheorem.com/) | hn-robotics-grant | 0.0 | 0.0 |
+| [Circuitbreak 2026: Software Hackathon](https://circuitbreak-2026.devpost.com/) | devpost | 5.0 | 0.0 |
+| [delete](https://lancerhacks-x-32289.devpost.com/) | devpost | 4.0 | 0.0 |
+| [Sapiens: A hackathon for human intelligence](https://sapiens-hackathon.devpost.com/) | devpost | 4.0 | 0.0 |
+| [Agentic AI @ UIUC x ElevenLabs: Voice Agents Build Night](https://agentic-ai-elevenlabs-night.devpost.com/) | devpost | 3.0 | 0.0 |
+| [Women in Data 2026](https://women-in-data-2026.devpost.com/) | devpost | 6.0 | 0.0 |
+| [WHAT THE HACK 2026](https://what-the-hack-2026.devpost.com/) | devpost | 5.0 | 0.0 |
+| [HackSheffield11](https://hacksheffield11.devpost.com/) | devpost | 4.0 | 0.0 |
+| [STEM For Tomorrow](https://stem-for-tomorrow.devpost.com/) | devpost | 5.0 | 0.0 |
+| [PromptWarsXSyntaxSquad](https://promptwarsxsyntaxsquad.devpost.com/) | devpost | 7.0 | 0.0 |
+| [Build AI on Kaspa](https://build-ai-on-kaspa.devpost.com/) | devpost | 4.0 | 0.0 |
+| [Workday Internal Hackathon](https://connect.events.workday.com/aiaf) | mlh | 3.0 | 0.0 |
+| [TechArenaX Vibe Coding Challenge — Season 01](https://techarenax-vcc-s01.devpost.com/) | devpost | 4.0 | 0.0 |
+| [SheHacks+ 11](https://www.shehacks.ca/) | mlh | 3.0 | 0.0 |
+| [Zyrelyx Global AI Hackathon](https://zyrelyx-global-ai-hackathon.devpost.com/) | devpost | 6.0 | 0.0 |
+| [HackUNCP 2027](https://hackuncp-2027.devpost.com/) | devpost | 4.0 | 0.0 |
+| [HackBU](https://hackbu.org/) | mlh | 3.0 | 0.0 |
+| [Techacks 5.0](https://techacks.tech) | mlh | 6.0 | 0.0 |
+| [Zero-G Hacks](https://zero-g-hacks.devpost.com/) | devpost | 6.0 | 0.0 |
+| [Dev 2.0](https://dev-2-0.devpost.com/) | devpost | 5.0 | 0.0 |
+| [MACHINE AGE](https://machineage.devpost.com/) | devpost | 7.0 | 0.0 |
+| [SunnyHacks Jan 2027](https://sunnyhacks-jan-2027.devpost.com/) | devpost | 4.0 | 0.0 |
+| [Hack312](https://hack312.devpost.com/) | devpost | 5.0 | 0.0 |
+| [Money Talks #3](https://money-talks-3.devpost.com/) | devpost | 4.0 | 0.0 |
+| [HER:200 Hackathon](https://her-200-hackathon.devpost.com/) | devpost | 4.0 | 1.0 |
+| [STEM Innovation Challenge 2026](https://stem-innovation-challenge-2026.devpost.com/) | devpost | 6.0 | 0.0 |
+| [Hack Canada 2027](https://hackcanada.org) | mlh | 3.0 | 0.0 |
+| [BostonHacks 2026](https://bostonhacks-2026.devpost.com/) | devpost | 3.0 | 0.0 |
+| [SMBP FinHack](https://smbp-finhack.devpost.com/) | devpost | 5.0 | 0.0 |
+| [BeachHack Season 8](https://www.beachhack.in/) | mlh | 2.0 | 0.0 |
+| [OVO Hack 48](https://ovo-hack-48.devpost.com/) | devpost | 4.0 | 0.0 |
+| [RAMHACK Mini 2026](https://ramhack-mini-2026.devpost.com/) | devpost | 3.0 | 0.0 |
+| [TUM XR Value Creation Hackathon 2026](https://tum-xr-hackathon-2026.devpost.com/) | devpost | 4.0 | 0.0 |
+| [unihacks](https://unihacks-youth.devpost.com/) | devpost | 3.0 | 0.0 |
+| [Diwali Festiverse: The Agent-to-Agent Hackathon (India Edition)](https://theagent-to-agent-hackathon.devpost.com/) | devpost | 9.0 | 0.0 |
+| [EVOLVE: 8090 AI Hackathon](https://evolve-8090.devpost.com/) | devpost | 3.0 | 0.0 |
+| [Imperial AI Hackathon](https://imperial-ai-hackathon.devpost.com/) | devpost | 6.0 | 0.0 |
+| [VexoHacks - An AI Wearables Hackathon](https://vexohacks.devpost.com/) | devpost | 3.0 | 0.0 |
+| [HackDécouverte II](https://hackdecouverte-ii.devpost.com/) | devpost | 3.0 | 0.0 |
+| [Hack 2 the Future: Business Track](https://hack-2-the-future.devpost.com/) | devpost | 3.0 | 0.0 |
+| [Show HN: Cerulion – ROS 2-compatible robotics runtime with multi-process replay](https://github.com/cerulion-inc/cerulion) | hn-robotics-grant | 0.0 | 1.0 |
+| [Emory Hacks 2026](https://emory-hacks-202.devpost.com/) | devpost | 4.0 | 1.0 |
+| [WiseStart 2026 Hackathon: Tallinn](https://wisestart-2026-tll.devpost.com/) | devpost | 4.0 | 0.0 |
+| [HackED Beta 2026](https://hacked-beta-2026.devpost.com/) | devpost | 3.0 | 0.0 |
+| [JEWEL CITY HACKS 6.0](https://jewel-city-hacks-6-0.devpost.com/) | devpost | 4.0 | 0.0 |
+| [Emory Hacks 2026](https://emory-hacks-26.devpost.com/) | devpost | 4.0 | 1.0 |
+| [Relate by Neo4j Hackathon](https://relate.devpost.com/) | devpost | 4.0 | 0.0 |
+| [DurHack 2026](https://durhack-26.devpost.com/) | devpost | 4.0 | 0.0 |
+| [WoHack](https://wohack.devpost.com/) | devpost | 5.0 | 0.0 |
+| [HackUMass XIV](https://hackumass-xiv.devpost.com/) | devpost | 4.0 | 0.0 |
+| [checkpoint journeys — hanoi](https://checkpoint-journeys-hanoi.devpost.com/) | devpost | 4.0 | 0.0 |
+| [DevNetwork [API + Cloud + AI] Hackathon 2027](https://devnetwork-api-hackathon-2027.devpost.com/) | devpost | 4.0 | 0.0 |
+| [The Dawn of Superintelligence \| Kaya AI Grand Challenge](https://kaya-ai-grand-challenge.devpost.com/) | devpost | 4.0 | 0.0 |
+| [Peninsula Innovation Hackathon](https://peninsula-innovation-hackathon.devpost.com/) | devpost | 3.0 | 0.0 |
+| [Silicon Valley Buildathon](https://silicon-valley-buildathon.devpost.com/) | devpost | 3.0 | 0.0 |
+| [GWC Projects Program Fall 2026](https://projects-program-fall-2026.devpost.com/) | devpost | 4.0 | 0.0 |
+| [WQCC Qiskit Fall Fest 2026](https://wqcc-qiskit-fall-fest-2026.devpost.com/) | devpost | 4.0 | 0.0 |
+| [UB Hacking 2026](https://ubhacking2026.devpost.com/) | devpost | 4.0 | 0.0 |
+| [Blockchain Innovation Challenge powered by Stellar](https://blockchain-stellar-ic.devpost.com/) | devpost | 5.0 | 0.0 |
+| [GullHacks](https://gullhacks2026.devpost.com/) | devpost | 5.0 | 0.0 |
+| [Robots with real-tissue muscle actuators achieve jumping, swimming and walking](https://ethz.ch/en/news-and-events/eth-news/news/2026/10/one-small-leap-for-a-muscle-one-giant-step-for-robotics.html) | hn-robotics-grant | 1.0 | 0.0 |
+| [Hack AI x Stan](https://hackai-toronto.devpost.com/) | devpost | 4.0 | 0.0 |
+| [PhysTech 2027: Physical Activity and Technology Hack Day](https://phystech2027.devpost.com/) | devpost | 3.0 | 0.0 |
+| [Codegeist 2026: Build with context. Ship with confidence.](https://codegeist2026.devpost.com/) | devpost | 4.0 | 0.0 |
+| [ExoMars discovers hidden water in Mars’ Grand Canyon](https://www.esa.int/Science_Exploration/Human_and_Robotic_Exploration/Exploration/ExoMars/ExoMars_discovers_hidden_water_in_Mars_Grand_Canyon) | hn-robotics-grant | 0.0 | 0.0 |
+| [Launch HN: Sieve (YC W22) – Pluggable APIs for Video Search](https://sievedata.com/) | hn-robotics-grant | 0.0 | 0.0 |
+| [HackUDC](https://hackudc.com) | mlh | 3.0 | 0.0 |
+| [HackUTD Roadshow](https://luma.com/UTDRoadshow) | mlh | 0.0 | 0.0 |
+| [EagleHacks 2027](https://eaglehacks2027.devpost.com/) | devpost | 5.0 | 0.0 |
+| [IBM Qiskit Hackathon - Bangladesh](https://ibm-qiskit-hackathon.devpost.com/) | devpost | 5.0 | 0.0 |
+| [IdeaLab Hacks](https://idealab-hacks.devpost.com/) | devpost | 3.0 | 0.0 |
+| [Solana Hackathon](https://events.mlh.com/events/15200-solana-hackathon) | mlh | 3.0 | 2.0 |
+| [FCA Hacks](https://lis-hack-day.devpost.com/) | devpost | 3.0 | 0.0 |
+| [HackBI X](https://hackbi.org/) | mlh | 2.0 | 0.0 |
+| [GreatUniHack 2026](https://greatunihack-2026.devpost.com/) | devpost | 5.0 | 0.0 |
+| [Mock PlutoHacks](https://mock-plutohacks.devpost.com/) | devpost | 5.0 | 0.0 |
 | [Hack Cats](https://hackkstate.tech/) | mlh | 3.0 | 0.0 |
-| [Project-ZH Hack Day](https://project-zh.devpost.com/) | devpost | 5.0 | 0.0 |
+| [Project-ZH Hack Day](https://project-zh.devpost.com/) | devpost | 4.0 | 0.0 |
 | [Vaani Agent Buildathon](https://vaani-agent-buildathon.devpost.com/) | devpost | 6.0 | 0.0 |
 | [Hacktoberfest Hack Day Grambling](https://hacktoberfest-hack-day.devpost.com/) | devpost | 5.0 | 0.0 |
 | [Hack With Karthik](https://hack-with-karthik.devpost.com/) | devpost | 5.0 | 0.0 |
 | [LancerHacks1.0](https://lancerhacks1-0.devpost.com/) | devpost | 8.0 | 0.0 |
-| [HackOut! 2027](https://hackout-branchout.devpost.com/) | devpost | 7.0 | 0.0 |
+| [HackOut! 2027](https://hackout-branchout.devpost.com/) | devpost | 6.0 | 0.0 |
 | [Solix AI Hackathon 2026](https://solix-ai-hackathon-2026.devpost.com/) | devpost | 5.0 | 0.0 |
 | [LancerHacks](https://lancerhacks2026.devpost.com/) | devpost | 8.0 | 0.0 |
-| [NorCal Hacks 27](https://norcal-hacks-27.devpost.com/) | devpost | 5.0 | 0.0 |
-| [SanD Hacks](https://sand-hacks-26.devpost.com/) | devpost | 4.0 | 0.0 |
-| [Hackperimeter](https://hackperimeter.devpost.com/) | devpost | 7.0 | 0.0 |
+| [NorCal Hacks 27](https://norcal-hacks-27.devpost.com/) | devpost | 4.0 | 0.0 |
+| [SanD Hacks](https://sand-hacks-26.devpost.com/) | devpost | 3.0 | 0.0 |
+| [Hackperimeter](https://hackperimeter.devpost.com/) | devpost | 6.0 | 0.0 |
 | [FSB AI Build-a-thon Event 02](https://fsb-ai-buildathon-02.devpost.com/) | devpost | 4.0 | 0.0 |
-| [GTransformer AI Buildathon 2026 — AI for Global Good](https://gtransformer-buildathon-2026.devpost.com/) | devpost | 4.0 | 0.0 |
-| [Business Battlefield 2027](https://business-battkefuekd.devpost.com/) | devpost | 5.0 | 0.0 |
-| [CSC Winter Sparkathon](https://csc-winter-sparkathon.devpost.com/) | devpost | 5.0 | 0.0 |
-| [DeveloperWeek New York 2027 Hackathon](https://developerweek-new-york-2027.devpost.com/) | devpost | 5.0 | 0.0 |
-| [GSD Hackathon](https://tbd-hackathon.devpost.com/) | devpost | 4.0 | 0.0 |
+| [GTransformer AI Buildathon 2026 — AI for Global Good](https://gtransformer-buildathon-2026.devpost.com/) | devpost | 3.0 | 0.0 |
+| [Business Battlefield 2027](https://business-battkefuekd.devpost.com/) | devpost | 4.0 | 0.0 |
+| [CSC Winter Sparkathon](https://csc-winter-sparkathon.devpost.com/) | devpost | 4.0 | 0.0 |
+| [DeveloperWeek New York 2027 Hackathon](https://developerweek-new-york-2027.devpost.com/) | devpost | 4.0 | 0.0 |
+| [Decisions Modeling for Greater Philadelphia](https://tbd-hackathon.devpost.com/) | devpost | 3.0 | 0.0 |
 | [NIJ FY 2026 Research and Evaluation on Drones as First Responders](https://www.grants.gov/search-results-detail/364139) | grants_gov | 0.0 | 1.0 |
 | [HackSheffield11](https://hacksheffield.uk) | mlh | 0.0 | 0.0 |
 | [SanD Hacks](https://hackathon.csesatucsd.com/) | mlh | 0.0 | 0.0 |
 | [Make Her Hack](https://make-her-hack.devpost.com/) | devpost | 4.0 | 0.0 |
-| [Taskforge](https://taskforge.devpost.com/) | devpost | 4.0 | 0.0 |
+| [Taskforge](https://taskforge.devpost.com/) | devpost | 3.0 | 0.0 |
 | [Hack Western 13](https://hackwestern.com) | mlh | 3.0 | 0.0 |
 | [Ship It: The Product Builders' Hackathon](https://ship-it-hackathon.devpost.com/) | devpost | 5.0 | 0.0 |
 | [CodeFest 2026 by ColorStackBU](https://codefest-2026-colorstackbu.devpost.com/) | devpost | 4.0 | 0.0 |
-| [RebelHacks 2027](https://rebelhacks-2027.devpost.com/) | devpost | 4.0 | 0.0 |
+| [RebelHacks 2027](https://rebelhacks-2027.devpost.com/) | devpost | 3.0 | 0.0 |
 | [UGREEN Hackathon 2026 on AI NAS](https://ugreenhackathon.devpost.com/) | devpost | 9.0 | 0.0 |
 | [Haven Las Vegas](https://haven-las-vegas.devpost.com/) | devpost | 5.0 | 1.0 |
 | [MineArena 1.0](https://minearena-1-0.devpost.com/) | devpost | 4.0 | 0.0 |
@@ -154,8 +233,8 @@ _The classifier couldn't confidently call these contest vs. grant vs. neither --
 | [Hack The Nest](https://hackthenest.tech/) | mlh | 2.0 | 0.0 |
 | [SanD Hacks](https://csesucsd.com/) | mlh | 0.0 | 0.0 |
 | [Since AI Hackathon](https://sinceai.ai/) | mlh | 6.0 | 0.0 |
-| [AccessED Hacks](https://accessed-hacks.devpost.com/) | devpost | 5.0 | 0.0 |
-| [SafeSpace Hacks](https://safespace-hacks.devpost.com/) | devpost | 5.0 | 0.0 |
+| [AccessED Hacks](https://accessed-hacks.devpost.com/) | devpost | 4.0 | 0.0 |
+| [SafeSpace Hacks - Judges Needed](https://safespace-hacks.devpost.com/) | devpost | 4.0 | 0.0 |
 | [Fiscal Year 2027 Counter Unmanned Aircraft Systems (C-UAS) Grant Program](https://www.grants.gov/search-results-detail/364067) | grants_gov | 0.0 | 1.0 |
 | [A Love Letter to Giant Robots](https://matt.blwt.io/post/a-love-letter-to-giant-robots/) | hn-robotics-grant | 0.0 | 0.0 |
 | [Japan Railways has giant robots doing maintenance work via VR-goggled operators](https://soranews24.com/2024/07/23/japan-railways-now-has-giant-robots-performing-maintenance-work-via-vr-goggled-operators/) | hn-robotics-grant | 0.0 | 0.0 |
@@ -163,11 +242,11 @@ _The classifier couldn't confidently call these contest vs. grant vs. neither --
 | [c0mpiled-14](https://c0mpiled-14.devpost.com/) | devpost | 5.0 | 0.0 |
 | [HackUTA](https://hackuta.com/) | mlh | 0.0 | 0.0 |
 | [Hack the Change](https://hackthechangeyyc.ca/) | mlh | 4.0 | 0.0 |
-| [LaunchPad Hacks](https://launchpad-hacks.devpost.com/) | devpost | 4.0 | 0.0 |
+| [LaunchPad Hacks (580k In Prizes!)](https://launchpad-hacks.devpost.com/) | devpost | 3.0 | 0.0 |
 | [HackPrinceton Fall 2026](https://www.hackprinceton.com) | mlh | 2.0 | 2.0 |
 | [BioHacks](https://www.bioeng4youth.ca) | mlh | 2.0 | 0.0 |
 | [SPU Hacks](https://spu-hacks.devpost.com/) | devpost | 6.0 | 0.0 |
-| [LooHacks](https://loohacks.devpost.com/) | devpost | 5.0 | 0.0 |
+| [LooHacks](https://loohacks.devpost.com/) | devpost | 4.0 | 0.0 |
 | [WHACK (Wellesley Hackathon)](https://www.wellesleyhacks.org/) | mlh | 2.0 | 0.0 |
 | [HACK.COMS](https://events.mlh.com/events/14418-hack-coms-2026) | mlh | 3.0 | 0.0 |
 | [305 Veterans Hackathon Edition November 2026 — 305Hackathons.vercel.app](https://305veteransnov2026.devpost.com/) | devpost | 6.0 | 0.0 |
@@ -176,8 +255,8 @@ _The classifier couldn't confidently call these contest vs. grant vs. neither --
 | [Junction](https://hackjunction.com) | mlh | 0.0 | 0.0 |
 | [HackTheBurgh](https://hacktheburgh.com/) | mlh | 3.0 | 0.0 |
 | [SBUHacks 2026](https://sbuhacks-2026.devpost.com/) | devpost | 6.0 | 0.0 |
-| [QWER Hacks](https://www.qwerhacks.com/) | mlh | 0.0 | 0.0 |
-| [The Atomiq Hackathon \| Qiskit Fall Fest 2026 at IEM](https://atomiq-hackathon-qff-26-iem.devpost.com/) | devpost | 9.0 | 0.0 |
+| [QWER Hacks](https://www.qwerhacks.com/) | mlh | 2.0 | 0.0 |
+| [The Atomiq Hackathon \| Qiskit Fall Fest 2026 at IEM](https://atomiq-hackathon-qff-26-iem.devpost.com/) | devpost | 8.0 | 0.0 |
 | [UCSC AI Hackathon](https://ucsc-ai-hackathon.devpost.com/) | devpost | 5.0 | 0.0 |
 | [IceHacks](https://icehacks.devpost.com/) | devpost | 4.0 | 2.0 |
 | [Get Hired Hack @ Columbia Startup Lab](https://get-hired-hack-nyc.devpost.com/) | devpost | 5.0 | 0.0 |
@@ -249,13 +328,12 @@ _The classifier couldn't confidently call these contest vs. grant vs. neither --
 | [.devHacks 2027](https://devhacks-2027.devpost.com/) | devpost | 5.0 | 0.0 |
 | [Central Hacks](https://central-hacks.devpost.com/) | devpost | 4.0 | 0.0 |
 | [Hack-a-ton with Friends](https://hack-a-ton-with-friends.devpost.com/) | devpost | 5.0 | 0.0 |
-| [ONHacks](https://onhacks.devpost.com/) | devpost | 5.0 | 0.0 |
 | [CommuniHacks](https://communihacks.devpost.com/) | devpost | 5.0 | 0.0 |
 | [Girls Hoo Hack 2026](https://girls-hoo-hack-2026.devpost.com/) | devpost | 5.0 | 0.0 |
 | [Tech to Treasure Hackathon](https://techtotreasure.devpost.com/) | devpost | 5.0 | 1.0 |
 | [Vibe Code Animated Maps](https://vibecode-animated-maps.devpost.com/) | devpost | 5.0 | 0.0 |
 | [Zoftware Hackathon](https://zoftware-agenthack.devpost.com/) | devpost | 5.0 | 0.0 |
-| [DeveloperWeek 2027 Hackathon](https://developerweek-2027-hackathon.devpost.com/) | devpost | 5.0 | 0.0 |
+| [DeveloperWeek 2027 Hackathon](https://developerweek-2027-hackathon.devpost.com/) | devpost | 4.0 | 0.0 |
 | [Ensign Build](https://ensign-build.devpost.com/) | devpost | 7.0 | 0.0 |
 | [Gator Hack V - AI Days 2026](https://gatorhack2026.devpost.com/) | devpost | 7.0 | 0.0 |
 | [CapCut x EAST2046 University of Cambridge Creator Lab Free Learning Campus](https://cambridge-creator-lab.devpost.com/) | devpost | 4.0 | 0.0 |
@@ -291,7 +369,7 @@ _The classifier couldn't confidently call these contest vs. grant vs. neither --
 | [Bridge The Gap Hacks](https://sq-hacks.devpost.com/) | devpost | 4.0 | 0.0 |
 | [Hack the Harvest](https://hack-the-harvest.devpost.com/) | devpost | 8.0 | 0.0 |
 | [Knight Hacks IX](https://knight-hacks-ix.devpost.com/) | devpost | 4.0 | 0.0 |
-| [Hook Em Hacks 2027](https://hook-em-hacks-2027.devpost.com/) | devpost | 5.0 | 0.0 |
+| [Hook Em Hacks 2027](https://hook-em-hacks-2027.devpost.com/) | devpost | 4.0 | 0.0 |
 | [Haven Asbury Park Game Jam - High School](https://haven-asbury-park.devpost.com/) | devpost | 4.0 | 0.0 |
 | [Teens Hack Houston Hackathon](https://tripleh.devpost.com/) | devpost | 5.0 | 0.0 |
 | [Cosmo Hacks 2026](https://cosmohacks.devpost.com/) | devpost | 7.0 | 0.0 |
@@ -319,11 +397,11 @@ _The classifier couldn't confidently call these contest vs. grant vs. neither --
 | [Ask HN: Should I use Cloudflare Turnstile to secure my public endpoints?](https://news.ycombinator.com/item?id=38412057) | hn-robotics-grant | 0.0 | 0.0 |
 | [HackTrent](https://www.hacktrent.ca/) | mlh | 0.0 | 0.0 |
 | [QMUL AI Hackathon](https://qmul-ai-hackathon.devpost.com/) | devpost | 5.0 | 0.0 |
-| [UniHack](https://unihack.eu/) | mlh | 5.0 | 2.0 |
-| [TAMU Datathon](https://tamudatathon.com/) | mlh | 2.0 | 0.0 |
+| [UniHack](https://unihack.eu/) | mlh | 6.0 | 2.0 |
+| [TAMU Datathon](https://tamudatathon.com/) | mlh | 3.0 | 0.0 |
 | [Startup Speedrun Hackathon](https://brainbase-startup-speedrun.devpost.com/) | devpost | 2.0 | 0.0 |
 | [Hack Western 13](https://hack-western-13.devpost.com/) | devpost | 4.0 | 0.0 |
-| [NSH @RPI 2027](https://nsh-rpi-2027.devpost.com/) | devpost | 5.0 | 0.0 |
+| [NSH @RPI 2027](https://nsh-rpi-2027.devpost.com/) | devpost | 4.0 | 0.0 |
 | [Hack Atlantic](https://hack-atlantic-2026.devpost.com/) | devpost | 0.0 | 0.0 |
 | [FormulaTech Hacks](https://formulatech-hacks.devpost.com/) | devpost | 0.0 | 0.0 |
 | [Jewel City Hacks 5.0](https://jewel-city-hacks-5-0.devpost.com/) | devpost | 0.0 | 0.0 |
@@ -337,13 +415,13 @@ _The classifier couldn't confidently call these contest vs. grant vs. neither --
 | [Hyperbloom September - Beginer Freindly](https://hyperbloom-september2.devpost.com/) | devpost | 0.0 | 0.0 |
 | [Emory Hacks](https://emoryhacks.com/) | mlh | 4.0 | 0.0 |
 | [YCP Hacks](https://ycphacks.io/) | mlh | 0.0 | 0.0 |
-| [2026-2027 Fall ESE Senior Design](https://ese4500f26.devpost.com/) | devpost | 4.0 | 0.0 |
+| [2026-2027 Fall ESE Senior Design](https://ese4500f26.devpost.com/) | devpost | 3.0 | 0.0 |
 | [DivHacks 2026](https://divhacks-2026.devpost.com/) | devpost | 0.0 | 0.0 |
 | [CommuniHacks](https://www.communihacks.ca) | mlh | 4.0 | 0.0 |
 | [OwlHacks 2026](https://owlhacks-2026.devpost.com/) | devpost | 4.0 | 0.0 |
 | [Emberhacks 2026](https://emberhacks-2026.devpost.com/) | devpost | 4.0 | 0.0 |
 | [SASEhack 2026](https://sasehack-2026.devpost.com/) | devpost | 6.0 | 0.0 |
-| [DevFest Münster 2026: Agentic AI Hackathon](https://devfest-ai-hackathon.devpost.com/) | devpost | 5.0 | 1.0 |
+| [DevFest Münster 2026: Agentic AI Hackathon](https://devfest-ai-hackathon.devpost.com/) | devpost | 4.0 | 1.0 |
 | [China's electric vehicle giants are betting big on humanoid robots](https://www.technologyreview.com/2025/02/14/1111920/chinas-electric-vehicle-giants-pivot-humanoid-robots/) | hn-robotics-grant | 1.0 | 0.0 |
 | [Hackathon TecNM Campus Saltillo 2026](https://www.road2tech.com/) | mlh | 2.0 | 0.0 |
 | [TigerHacks](https://tigerhacks.dev) | mlh | 0.0 | 0.0 |
@@ -363,7 +441,7 @@ _The classifier couldn't confidently call these contest vs. grant vs. neither --
 | [Technica Hacks](https://gotechnica.org/) | mlh | 2.0 | 2.0 |
 | [HackRU](https://www.hackru.org/) | mlh | 3.0 | 0.0 |
 | [HackBIOS](https://hackbios.xyz/) | mlh | 0.0 | 0.0 |
-| [Build with Gemma - Innovate in Windsor](https://innovate-in-windsor-hackathon.devpost.com/) | devpost | 5.0 | 0.0 |
+| [Build with Gemma - Innovate in Windsor](https://innovate-in-windsor-hackathon.devpost.com/) | devpost | 4.0 | 0.0 |
 | [SC Quantathon v3](https://sc-quantathon-v3.devpost.com/) | devpost | 5.0 | 0.0 |
 | [GenZ Can Hack 2026](https://genz-can-hack-2026.devpost.com/) | devpost | 0.0 | 0.0 |
 | [HackGB](https://hackgb.com/) | mlh | 0.0 | 0.0 |
@@ -412,7 +490,7 @@ _The classifier couldn't confidently call these contest vs. grant vs. neither --
 | [Tactical Behaviors for Autonomous Maneuver](https://www.grants.gov/search-results-detail/339728) | grants_gov | 0.0 | 0.0 |
 | [National Robotics Initiative](https://www.grants.gov/search-results-detail/200793) | grants_gov | 0.0 | 0.0 |
 | [UNITED STATES MILITARY ACADEMY Broad Agency Announcement](https://www.grants.gov/search-results-detail/325932) | grants_gov | 0.0 | 0.0 |
-| [Foundational Research in Robotics](https://www.grants.gov/search-results-detail/324369) | grants_gov | 0.0 | 0.0 |
+| [Foundational Research in Robotics (FRR)](https://www.grants.gov/search-results-detail/324369) | grants_gov | 0.0 | 0.0 |
 | [Cyber-Physical Systems](https://www.grants.gov/search-results-detail/60697) | grants_gov | 0.0 | 0.0 |
 | [General &amp; Age-Related Disabilities Engineering (GARDE)](https://www.grants.gov/search-results-detail/59006) | grants_gov | 0.0 | 0.0 |
 | [ROBOTICS OUTREACH COMPETITION - ROC](https://www.grants.gov/search-results-detail/58164) | grants_gov | 1.0 | 0.0 |
@@ -560,7 +638,6 @@ _The classifier couldn't confidently call these contest vs. grant vs. neither --
 | [Emergent Ventures](https://sologrants.com/guide/emergentventures) | sologrants | 0.0 | 6.0 |
 | [VitaDAO Fellowship](https://www.vitadao.com/fellowship) | nayafia_microgrants | 1.0 | 2.0 |
 | [Unitary Fund](http://unitary.fund/) | nayafia_microgrants | 0.0 | 2.0 |
-| [Trelis AI Grants](https://trelis.com/trelis-ai-grants/) | nayafia_microgrants | 0.0 | 0.0 |
 | [Thiel Fellowship](https://thielfellowship.org/) | nayafia_microgrants | 0.0 | 3.0 |
 | [Sisters of Perpetual Indulgence](https://www.thesisters.org/grants) | nayafia_microgrants | 0.0 | 2.0 |
 | [SciFounders](https://scifounders.com/) | nayafia_microgrants | 0.0 | 1.0 |
@@ -570,7 +647,7 @@ _The classifier couldn't confidently call these contest vs. grant vs. neither --
 | [Pollination Project](https://thepollinationproject.org/) | nayafia_microgrants | 0.0 | 6.0 |
 | [Patch Grants](https://www.joinpatch.org/grants/) | nayafia_microgrants | 0.0 | 4.0 |
 | [Open Humans Project Grant](https://www.openhumans.org/grants/) | nayafia_microgrants | 0.0 | 2.0 |
-| [NLNet Foundation](https://nlnet.nl/propose/) | nayafia_microgrants | 0.0 | 2.0 |
+| [NLNet Foundation](https://nlnet.nl/propose/) | nayafia_microgrants | 0.0 | 4.0 |
 | [Native Cultures Fund](https://www.hafoundation.org/Grantseekers/Native-Cultures-Fund) | nayafia_microgrants | 0.0 | 0.0 |
 | [Nagarathna Memorial Grant](https://thejeshgn.com/projects/nagarathna-memorial-grant/) | nayafia_microgrants | 0.0 | 5.0 |
 | [Mitzvoters](https://www.mitzvoters.org/) | nayafia_microgrants | 0.0 | 0.0 |
@@ -584,6 +661,7 @@ _The classifier couldn't confidently call these contest vs. grant vs. neither --
 | [Emergent Ventures](https://www.mercatus.org/emergentventures) | nayafia_microgrants | 0.0 | 2.0 |
 | [Da Vinci Fellowship](https://davincifellowship.com/) | nayafia_microgrants | 0.0 | 2.0 |
 | [Clarity Health Fund](https://www.clarityhealthfund.org/) | nayafia_microgrants | 0.0 | 5.0 |
+| [Cactus Capital](https://cactuscapital.org/) | nayafia_microgrants | 0.0 | 0.0 |
 | [cache money grants](https://cachemoney.xyz/grants/) | nayafia_microgrants | 0.0 | 1.0 |
 | [Bellare Grants](https://bellaregrants.netlify.app/) | nayafia_microgrants | 0.0 | 1.0 |
 | [Bed-Stuy Create & Connect Fund](https://laundromatproject.org/create-connect-fund/) | nayafia_microgrants | 0.0 | 1.0 |
@@ -592,7 +670,7 @@ _The classifier couldn't confidently call these contest vs. grant vs. neither --
 | [ACX Grants](https://www.astralcodexten.com/p/acx-grants-results-2024) | nayafia_microgrants | 2.0 | 3.0 |
 | [Arraig Grants (formerly Éire Ventures)](https://arraig.com/micro-grants/) | nayafia_microgrants | 0.0 | 1.0 |
 | [5x5 Night](http://5x5night.com/) | nayafia_microgrants | 2.0 | 1.0 |
-| [LA Hacks 27](https://lahacks.com) | mlh | 4.0 | 0.0 |
+| [LA Hacks 27](https://lahacks.com) | mlh | 0.0 | 0.0 |
 | [WEHack](https://www.wehackutd.com/) | mlh | 2.0 | 0.0 |
 | [MariHacks](https://www.marihacks.com/) | mlh | 0.0 | 0.0 |
 | [HackKU27](https://www.hackku.org/) | mlh | 0.0 | 0.0 |
@@ -602,12 +680,12 @@ _The classifier couldn't confidently call these contest vs. grant vs. neither --
 | [WiCHacks](https://wichacks.io/) | mlh | 0.0 | 0.0 |
 | [HackHERS](https://ruhackhers.org/) | mlh | 2.0 | 0.0 |
 | [HackIllinois](https://www.hackillinois.org/) | mlh | 0.0 | 0.0 |
-| [Hacklytics 2027](https://hacklytics2027.web.app/) | mlh | 2.0 | 0.0 |
+| [Hacklytics 2027](https://hacklytics2027.web.app/) | mlh | 3.0 | 0.0 |
 | [CUhackit](https://cuhack.it/) | mlh | 0.0 | 0.0 |
 | [SF Hacks](https://sfhacks.io) | mlh | 3.0 | 0.0 |
 | [MakeUofT](http://makeuoft.ca/) | mlh | 3.0 | 0.0 |
-| [InnovateHer](https://innovateherhacks.org/) | mlh | 3.0 | 0.0 |
-| [Hack_NCState](https://hackncstate.org/) | mlh | 4.0 | 0.0 |
+| [InnovateHer](https://innovateherhacks.org/) | mlh | 2.0 | 0.0 |
+| [Hack_NCState](https://hackncstate.org/) | mlh | 3.0 | 0.0 |
 | [SpartaHack](https://www.spartahack.com/) | mlh | 2.0 | 0.0 |
 | [Hack@Brown 2027](https://hackatbrown.org/) | mlh | 0.0 | 0.0 |
 | [UGAHacks](https://ugahacks.com/) | mlh | 3.0 | 0.0 |
@@ -621,7 +699,6 @@ _The classifier couldn't confidently call these contest vs. grant vs. neither --
 | [DurHack](https://durhack.com) | mlh | 3.0 | 0.0 |
 | [HackUMass](https://www.hackumass.com/) | mlh | 4.0 | 0.0 |
 | [HackRPI 2026](https://hackrpi.com/) | mlh | 2.0 | 0.0 |
-| [MakeCU](https://v0-curc-makecu.vercel.app/) | mlh | 0.0 | 0.0 |
 | [HackUTD](https://zeroday.hackutd.co) | mlh | 5.0 | 0.0 |
 | [hackCBS 9.O](https://hackcbs.tech) | mlh | 2.0 | 0.0 |
 | [Hack at Penn State](https://hackpsu.org) | mlh | 2.0 | 0.0 |
@@ -663,7 +740,7 @@ _The classifier couldn't confidently call these contest vs. grant vs. neither --
 | [Global Hack Week: Data](https://events.mlh.io/events/14416-global-hack-week-data) | mlh | 1.0 | 0.0 |
 | [Hack the Change 2026](https://hack-the-change-2026.devpost.com/) | devpost | 7.0 | 0.0 |
 | [The CAD Challenge 2026](https://the-cad-challenge-2026.devpost.com/) | devpost | 5.0 | 0.0 |
-| [Brewing Codes 4.0](https://brewing-codes-4-0.devpost.com/) | devpost | 4.0 | 0.0 |
+| [Brewing Codes 4.0](https://brewing-codes-4-0.devpost.com/) | devpost | 3.0 | 0.0 |
 | [Evorozen Apex: NextGen AI Buildathon](https://evorozen-apex.devpost.com/) | devpost | 0.0 | 0.0 |
 | [Galuxium Nexus V2](https://galuxium-nexus-v2-29411.devpost.com/) | devpost | 6.0 | 0.0 |
 | [Syndicate by Maximor](https://syndicate-by-maximor.devpost.com/) | devpost | 4.0 | 0.0 |
@@ -678,14 +755,14 @@ _The classifier couldn't confidently call these contest vs. grant vs. neither --
 | [MakeUC 2026](https://makeuc-2026-30884.devpost.com/) | devpost | 5.0 | 0.0 |
 | [CityCamp Gainesville Hack Day](https://citycamp-hack-day.devpost.com/) | devpost | 0.0 | 0.0 |
 | [HopHacks Fall 2026](https://hophacks-fall-2026.devpost.com/) | devpost | 4.0 | 0.0 |
-| [BioHacks](https://biohacksmcmaster.devpost.com/) | devpost | 5.0 | 0.0 |
+| [BioHacks 2026](https://biohacksmcmaster.devpost.com/) | devpost | 5.0 | 0.0 |
 | [SourceHacks V1](https://sourcehacksv1.devpost.com/) | devpost | 0.0 | 0.0 |
 | [Arbiter Hacks V1](https://arbiter-hacks-v1.devpost.com/) | devpost | 5.0 | 0.0 |
 | [Hyphen-Hacks](https://hyphen-hacks26.devpost.com/) | devpost | 5.0 | 0.0 |
 | [TigerHacks 2026](https://tigerhacks-2026.devpost.com/) | devpost | 0.0 | 0.0 |
-| [Revolution](https://revolution-mty2026.devpost.com/) | devpost | 4.0 | 0.0 |
-| [H.A.R.D. Hack 2027](https://h-a-r-d-hack-2027.devpost.com/) | devpost | 4.0 | 0.0 |
-| [InnovArt 2027: Art and Technology Hack Day](https://innovart2027.devpost.com/) | devpost | 4.0 | 0.0 |
+| [Revolution](https://revolution-mty2026.devpost.com/) | devpost | 3.0 | 0.0 |
+| [H.A.R.D. Hack 2027](https://h-a-r-d-hack-2027.devpost.com/) | devpost | 3.0 | 0.0 |
+| [InnovArt 2027: Art and Technology Hack Day](https://innovart2027.devpost.com/) | devpost | 3.0 | 0.0 |
 | [Global Innovation Build Challenge V2](https://gibc-v2.devpost.com/) | devpost | 1.0 | 0.0 |
 | [GatewayHacks 2026 \| Software & AI](https://gatewayhacks-2026.devpost.com/) | devpost | 5.0 | 0.0 |
 | [OpenCV AI Competition 2026, powered by AWS](https://opencv26.devpost.com/) | devpost | 5.0 | 1.0 |
@@ -699,14 +776,14 @@ _5 accepted item(s) are confirmed ineligible for this operator's profile (profil
 
 | Failing field | Count |
 | --- | --- |
+| max_age | 3 |
 | requires_incorporation | 2 |
-| max_age | 2 |
-| equity_required | 1 |
 
 ## Sources needing attention
 
 | Source | Status | Last count | Error |
 | --- | --- | --- | --- |
+| grants_gov | ERROR | 0 | SSLError: HTTPSConnectionPool(host='www.grants.gov', port=443): Max retries exceeded with url: /xml-extract (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)'))) |
 | herox | ERROR | 0 | JSONDecodeError: Expecting value: line 1 column 1 (char 0) |
 
 <!-- END AUTOGEN -->
